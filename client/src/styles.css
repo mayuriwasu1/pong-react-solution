@@ -1,0 +1,80 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #0b0b0f;
+  color: #fff;
+  font-family: monospace, system-ui;
+  display: flex;
+  justify-content: center;
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 24px 12px;
+  width: 100%;
+  max-width: 840px;
+}
+
+h1 {
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.hud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 13px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+}
+.hud b { color: rgba(255, 255, 255, 0.5); font-weight: 400; margin-right: 6px; }
+.hud .you { color: #22d3ee; font-style: normal; }
+.hud .phase {
+  margin-left: auto;
+  padding: 1px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+}
+.hud .phase.playing { background: rgba(34, 211, 238, 0.2); color: #22d3ee; }
+.hud .phase.waiting { background: rgba(250, 204, 21, 0.18); color: #facc15; }
+.hud .phase.opponentLeft { background: rgba(248, 113, 113, 0.2); color: #f87171; }
+
+.court {
+  position: relative;
+  width: 100%;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  background: #000;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: rgba(0, 0, 0, 0.7);
+  text-align: center;
+}
+
+.overlay p { font-size: 20px; margin: 0; }
+.overlay span { font-size: 13px; opacity: 0.7; }
+
+.hint { opacity: 0.6; font-size: 13px; }
