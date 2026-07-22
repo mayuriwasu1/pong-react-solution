@@ -73,3 +73,4 @@ cd client && npm run dev   # http://localhost:5173
 
 Vite proxies `/socket.io` to the server on :3000, so `io('/')` works the same
 in dev as in production.
+# pong-react-solution
